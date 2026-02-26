@@ -45,9 +45,15 @@ tl;dr:
 |`0x0225`|操作: 進む|2|
 |`0x0226`|操作: 停止|4|
 |`0x0227`|操作: 更新|3|
-|`0x022A`|操作: ブックマーク|6|
-
-
+|`0x022A`|操作: ブックマーク|6|  
+  
+### AppKeyの動作の変更  
+1. レジストリエディタで以下を開く    
+`HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\AppKey\`  
+2. 変更したいキーのAppKeyの数字が書いてあるフォルダアイコンを選択  
+3. 文字列型の値を作り、名前を "ShellExecute", 値を起動したいアプリやスクリプトの名前にする  
+4. ???
+5. Profit!
 
 
 
