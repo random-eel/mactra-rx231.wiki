@@ -1,8 +1,7 @@
 # 設定変更ツール (Mactra Keyboard Customzier)
-![Customizer]()
 <p align="center">
 <a href="https://random-eel.github.io/mactra-configurator/index.html">
-<img width="40%" src="https://github.com/random-eel/mactra-rx231/blob/8d13df9c9999e248091f9c6724c0883f23cd112a/images/customizer-image-0.png"></a>
+<img width="60%" src="https://github.com/random-eel/mactra-rx231/blob/8d13df9c9999e248091f9c6724c0883f23cd112a/images/customizer-image-0.png"></a>
 </p>
 
 [ここをクリックで変更ツールへ](https://random-eel.github.io/mactra-configurator/index.html)
